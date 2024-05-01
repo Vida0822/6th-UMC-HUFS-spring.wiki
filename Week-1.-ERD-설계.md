@@ -1,1 +1,1 @@
-![](https://github.com/Vida0822/6th-UMC-HUFS-spring/wiki/WEEK-3.-%EC%8B%A4%EC%8A%B5-%EA%B3%BC%EC%A0%9C-%E2%80%90-API-%EC%84%A4%EA%B3%84)
+<img width="560" alt="erd" src="https://github.com/Vida0822/6th-UMC-HUFS-spring/assets/132312673/8fce2c2a-72d2-4ea0-9171-d9cd3cc8653d">
